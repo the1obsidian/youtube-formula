@@ -38,7 +38,7 @@ Built and used on a real channel, in public:
 | Weekly upload planner | — | ✅ |
 | Pre-upload QC + audio + phone-encode checklists | — | ✅ |
 
-**Get the Full Kit ($29 founding price):** PAYHIP_FORMULA_URL
+**Get the Full Kit ($29 founding price):** https://payhip.com/b/VCYy3
 **Books + tools:** https://the1obsidian.github.io/obsidian-shop/
 **Generate your own fight clips:** https://happywon-studio.pages.dev
 **Community:** https://discord.gg/YZTPCbgVPg
